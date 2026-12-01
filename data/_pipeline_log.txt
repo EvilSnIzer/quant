@@ -1,60 +1,60 @@
 [fetch] Yahoo Finance: 18 portfolio assets + 2 benchmarks, 5y daily
-[fetch] wrote prices_portfolio.csv: 1827 rows x 18 cols, 2021-11-24 → 2026-11-24
-[fetch] wrote prices_benchmark.csv: 1827 rows x 2 cols, 2021-11-24 → 2026-11-24
-[fetch] FRED DGS10: 16207 observations
-[fetch] FRED VIXCLS: 9322 observations
-[fetch] FRED DTWEXBGS: 5236 observations
+[fetch] wrote prices_portfolio.csv: 1827 rows x 18 cols, 2021-12-01 → 2026-12-01
+[fetch] wrote prices_benchmark.csv: 1827 rows x 2 cols, 2021-12-01 → 2026-12-01
+[fetch] FRED DGS10: 16211 observations
+[fetch] FRED VIXCLS: 9328 observations
+[fetch] FRED DTWEXBGS: 5240 observations
 [fetch] wrote _fetch_manifest.json
 [fetch] done
-[returns] equity trading calendar: 1254 days (2021-11-24 → 2026-11-23)
-[returns] wrote returns_wide.csv 1253x18
+[returns] equity trading calendar: 1255 days (2021-12-01 → 2026-12-01)
+[returns] wrote returns_wide.csv 1254x18
 [returns] full-sample annualized mean returns:
-AAPL       0.199
-MSFT       0.124
-NVDA       0.470
-GOOGL      0.188
-AMZN       0.139
-META       0.220
-TSLA       0.185
-AMD        0.388
-NFLX       0.075
-CRM       -0.006
-ORCL       0.155
-ADBE      -0.145
-AVGO       0.469
-QCOM       0.098
-INTC       0.222
-BTC-USD    0.150
-ETH-USD    0.052
-SOL-USD    0.194
+AAPL       0.196
+MSFT       0.122
+NVDA       0.468
+GOOGL      0.207
+AMZN       0.148
+META       0.256
+TSLA       0.208
+AMD        0.404
+NFLX       0.099
+CRM        0.029
+ORCL       0.156
+ADBE      -0.143
+AVGO       0.488
+QCOM       0.107
+INTC       0.237
+BTC-USD    0.144
+ETH-USD    0.032
+SOL-USD    0.181
 dtype: float64
 [returns] done
 [risk] wrote rolling_vol, drawdown, var_daily, corr_full, corr_rolling,
 [risk]       portfolio_metrics, risk_summary
-[risk] latest portfolio vol30=43.5%  var95=2.58%  avg_corr=0.28
+[risk] latest portfolio vol30=43.4%  var95=2.58%  avg_corr=0.27
 [risk] done
-[regimes] clustering on 1164 days x 5 features: ['avg_vol30', 'vol30_dispersion', 'avg_pairwise_corr', 'port_vol30', 'vix']
-[regimes] k=4: cluster shares = {1: 0.493, 2: 0.278, 3: 0.127, 0: 0.101}
-[regimes] k=4: silhouette = 0.317
+[regimes] clustering on 1165 days x 5 features: ['avg_vol30', 'vol30_dispersion', 'avg_pairwise_corr', 'port_vol30', 'vix']
+[regimes] k=4: cluster shares = {1: 0.493, 2: 0.278, 0: 0.124, 3: 0.106}
+[regimes] k=4: silhouette = 0.314
 [regimes] centroid profile (annualized vol / avg corr / VIX):
           avg_vol30  avg_pairwise_corr  port_vol30     vix
 Low           0.392              0.309       0.218  15.964
 Normal        0.469              0.301       0.279  18.231
-Elevated      0.470              0.559       0.347  25.565
-Crisis        0.645              0.588       0.520  25.646
+Elevated      0.470              0.559       0.345  25.679
+Crisis        0.644              0.576       0.517  25.523
 [regimes] chose k=4; regimes.csv/regime_episodes.csv/regime_summary.csv written
 regime_name  n_days  pct_days  n_episodes  avg_episode_days  max_episode_days  avg_port_vol30  avg_pairwise_corr  avg_vix  avg_port_daily_return  worst_port_day
-     Crisis     117     0.093           3            39.000                57           0.514              0.592   25.049                  0.001          -0.088
-   Elevated     146     0.117           7            20.857                71           0.352              0.570   25.226                 -0.001          -0.069
+     Crisis     122     0.097           4            30.500                57           0.510              0.579   25.026                  0.001          -0.088
+   Elevated     142     0.113           7            20.286                71           0.350              0.570   25.332                 -0.000          -0.069
         Low     575     0.459          11            52.273               160           0.218              0.307   16.066                  0.002          -0.062
-     Normal     326     0.260          12            27.167                52           0.280              0.302   18.485                 -0.001          -0.063
+     Normal     326     0.260          12            27.167                52           0.280              0.302   18.457                 -0.001          -0.063
 [regimes] done
 [powerbi] corr_long.csv: 1836 rows
 [powerbi] dim_asset.csv: 20 rows
-[powerbi] dim_date.csv: 1826 rows
-[powerbi] fact_returns.csv: 22554 rows
-[powerbi] portfolio_daily.csv: 1253 rows
-[powerbi] regime_episodes.csv: 34 rows
+[powerbi] dim_date.csv: 1827 rows
+[powerbi] fact_returns.csv: 22572 rows
+[powerbi] portfolio_daily.csv: 1254 rows
+[powerbi] regime_episodes.csv: 35 rows
 [powerbi] regime_summary.csv: 4 rows
 [powerbi] risk_summary.csv: 19 rows
 [powerbi] done

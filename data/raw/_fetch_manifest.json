@@ -1,8 +1,8 @@
 {
-  "fetched_at_utc": "2026-11-24T10:35:45+00:00",
+  "fetched_at_utc": "2026-12-01T16:53:27+00:00",
   "source": "Yahoo Finance (yfinance) + FRED fredgraph.csv",
   "yfinance_version": "1.8.0",
-  "pandas_version": "3.1.1",
+  "pandas_version": "3.1.2",
   "years": 5,
   "portfolio_assets": [
     "AAPL",
@@ -34,8 +34,8 @@
     "DTWEXBGS"
   ],
   "price_range": {
-    "start": "2021-11-24",
-    "end": "2026-11-24",
+    "start": "2021-12-01",
+    "end": "2026-12-01",
     "rows": 1827
   }
 }

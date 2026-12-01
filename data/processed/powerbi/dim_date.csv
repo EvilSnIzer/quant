@@ -1,11 +1,4 @@
 date,year,quarter,month,month_name,day,weekday,week_of_year
-2021-11-24,2021,4,11,Nov,24,Wednesday,47
-2021-11-25,2021,4,11,Nov,25,Thursday,47
-2021-11-26,2021,4,11,Nov,26,Friday,47
-2021-11-27,2021,4,11,Nov,27,Saturday,47
-2021-11-28,2021,4,11,Nov,28,Sunday,47
-2021-11-29,2021,4,11,Nov,29,Monday,48
-2021-11-30,2021,4,11,Nov,30,Tuesday,48
 2021-12-01,2021,4,12,Dec,1,Wednesday,48
 2021-12-02,2021,4,12,Dec,2,Thursday,48
 2021-12-03,2021,4,12,Dec,3,Friday,48
@@ -1825,3 +1818,11 @@ date,year,quarter,month,month_name,day,weekday,week_of_year
 2026-11-21,2026,4,11,Nov,21,Saturday,47
 2026-11-22,2026,4,11,Nov,22,Sunday,47
 2026-11-23,2026,4,11,Nov,23,Monday,48
+2026-11-24,2026,4,11,Nov,24,Tuesday,48
+2026-11-25,2026,4,11,Nov,25,Wednesday,48
+2026-11-26,2026,4,11,Nov,26,Thursday,48
+2026-11-27,2026,4,11,Nov,27,Friday,48
+2026-11-28,2026,4,11,Nov,28,Saturday,48
+2026-11-29,2026,4,11,Nov,29,Sunday,48
+2026-11-30,2026,4,11,Nov,30,Monday,49
+2026-12-01,2026,4,12,Dec,1,Tuesday,49
